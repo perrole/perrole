@@ -1,16 +1,16 @@
-## Hi there 👋
-
-<!--
-**perrole/perrole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# ¡Hola! Soy Perrole
+**Dev principiante en formación**
+ 
+Estoy aprendiendo programación por mi cuenta, todos los días.
+ 
+- Actualmente aprendiendo: **Python** y proximamente mas lenguajes :)
+- Experiencia previa: **Godot** y **Unity**, con videojuegos simples y uno complejo sin subir publicamente.
+- Mis ejercicios: [ejercicios-python](https://github.com/perrole/ejercicios-python)
+ 
+## Ahora mismo
+- Practicando Python a diario
+- Mejorando mi inglés leyendo documentación
+- Construyendo mi primer proyecto de consola
+ 
+## Tecnologías
+Python · Git · GitHub · Godot · Unity
